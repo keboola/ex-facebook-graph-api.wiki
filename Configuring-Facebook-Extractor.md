@@ -46,7 +46,7 @@ replace the \<configId> with actual id of created config of keboola.ex-facebook.
 ```
 
 ### 3. Save configuration json
-Here extracts selected page insights for over last 1000 days(query name page), all feed posts and comments(query name scrape) and selected posts insights
+Here extracts selected page insights for over last 1000 days(query name page), all feed posts and comments(query name scrape) and selected posts insights(query name posts)
 
 ```
 {
