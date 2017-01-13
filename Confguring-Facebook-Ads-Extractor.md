@@ -82,15 +82,15 @@ Here extracts ads(query name ads), campaigns(query name campaigns), ads insights
 
 the following table is the configuration of the old fb ads extractor to extract the same data:
 
-
-|endpoint|params|dataType|dataField|recursionParams|rowId|
-|--|--|--|--|--|--|
-|act_xxx/ads|{"fields":"id,name,adset_id"}|ads|data||4|
+```
+|endpoint         |params|dataType|dataField|recursionParams|rowId|
+|------------------------------------------------------------------
+|act_xxx/ads      |{"fields":"id,name,adset_id"}|ads|data||4|
 |act_xxx/campaigns|{"fields":"id,name,account_id"}|campaigns|data||2|
-|{4:id}/insights|{"fields":"ad_id,impressions,reach,actions,clicks,spend","action_breakdowns":"action_type","date_preset":"last_month","time_increment":"1"}|ads_insights|data||5|
-|act_xxx|{"fields":"account_id,currency,business_name"}|accounts|.||1|
-|act_xxx/adsets|{"fields":"id,name,campaign_id"}|adsets|data||3|
-
+|{4:id}/insights  |{"fields":"ad_id,impressions,reach,actions,clicks,spend","action_breakdowns":"action_type","date_preset":"last_month","time_increment":"1"}|ads_insights|data||5|
+|act_xxx          |{"fields":"account_id,currency,business_name"}|accounts|.||1|
+|act_xxx/adsets   |{"fields":"id,name,campaign_id"}|adsets|data||3|
+```
 
 The resulting data structure may vary but the data it self should be the same.
 
