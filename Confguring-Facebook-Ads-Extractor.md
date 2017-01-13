@@ -1,5 +1,7 @@
-1. After creating a config of keboola.ex-facebook-ads component, authorize your facebook ads account in ui of created configuration
-2. List ad accounts via call POST https://docker-runner.keboola.com/docker/keboola.ex-facebook-ads/action/adaccounts with sapi token(x-storageapi-token) in the header and body:
+###1. Create config and authorize fb account
+After creating a config of keboola.ex-facebook-ads component, authorize your facebook ads account in ui of created configuration
+### 2. Get the list of ad accounts
+List ad accounts via call POST https://docker-runner.keboola.com/docker/keboola.ex-facebook-ads/action/adaccounts with sapi token(x-storageapi-token) in the header and body:
 ```
 {
   "configData": {
@@ -24,7 +26,7 @@ replace the \<configId> with actual id of created config of keboola.ex-facebook-
 ]
 ```
 
-3. save configuration json:
+### 3. Save configuration json
 Here extracts ads(query name ads), campaigns(query name campaigns), ads insights(query name ads_insights) and adsets (query name adsets)
 
 ```
