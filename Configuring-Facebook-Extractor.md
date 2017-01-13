@@ -51,7 +51,7 @@ Here extracts selected page insights for over last 1000 days(query name page), a
 ```
 {
   "accounts": {
-"177057932317550": {
+    "177057932317550": {
       "id": "177057932317550",
       "name": "Keboola",
       "category": "Software"
@@ -74,7 +74,7 @@ Here extracts selected page insights for over last 1000 days(query name page), a
       "type": "nested-query",
       "query": {
         "path": "feed",
-        "fields": "caption,message,created_time,type,description,comments{message,created_time,from}",
+        "fields": "caption,message,created_time,type,description",
         "ids": "177057932317550"
       }
     },
