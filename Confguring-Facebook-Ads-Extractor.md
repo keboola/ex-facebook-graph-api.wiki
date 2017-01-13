@@ -1,5 +1,3 @@
-## Confguring Facebook Ads Extractor:
-
 1. After creating a config of keboola.ex-facebook-ads component, authorize your facebook ads account in ui of created configuration
 2. List ad accounts via call POST https://docker-runner.keboola.com/docker/keboola.ex-facebook-ads/action/adaccounts with sapi token(x-storageapi-token) in the header and body:
 ```
