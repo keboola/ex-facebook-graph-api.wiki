@@ -18,8 +18,7 @@ replace the \<configId> with actual id of created config of keboola.ex-facebook-
 [
   {
     "account_id": "310918693",
-    "id": "act_310918693",
-    "currency": "CZK",
+    "id": "act_310918693", 
     "business_name": "",
     "name": "Tomas Kacurez"
   }
@@ -34,8 +33,7 @@ Here extracts ads(query name ads), campaigns(query name campaigns), ads insights
   "accounts": {
     "act_310918693": {
       "account_id": "310918693",
-      "id": "act_310918693",
-      "currency": "CZK",
+      "id": "act_310918693",    
       "business_name": "",
       "name": "Tomas Kacurez"
     }
@@ -90,7 +88,7 @@ the following table is the configuration of the old fb ads extractor to extract 
 |act_xxx/ads      |{"fields":"id,name,adset_id"}|ads|data||4|
 |act_xxx/campaigns|{"fields":"id,name,account_id"}|campaigns|data||2|
 |{4:id}/insights  |{"fields":"ad_id,impressions,reach,actions,clicks,spend","action_breakdowns":"action_type","date_preset":"last_month","time_increment":"1"}|ads_insights|data||5|
-|act_xxx          |{"fields":"account_id,currency,business_name"}|accounts|.||1|
+|act_xxx          |{"fields":"account_id,business_name"}|accounts|.||1|
 |act_xxx/adsets   |{"fields":"id,name,campaign_id"}|adsets|data||3|
 ```
 
