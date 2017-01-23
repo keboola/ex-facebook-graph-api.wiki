@@ -91,4 +91,24 @@ Here extracts selected page insights for over last 1000 days(query name page), a
 }
 ```
 
+### Some Hints
 
+to download the whole feed including posts likes, comments and subcomments and its likes, update the fields parameter of the **scrape** query as follows:
+```
+"fields": "caption,message,created_time,type,description,likes{name,username},comments{message,created_time,from,likes{name,username},comments{message,created_time,from,likes{name,username}}}"
+
+```
+
+to incrementally download only posts created past few days ago, use **since** parameter as follows:
+```
+{
+    "name": "scrape",
+    "type": "nested-query",
+    "since" "14 days ago",
+    "query": {
+      "path": "feed",
+      "fields": "caption,message,created_time,type,description",
+      "ids": "177057932317550"
+    }
+}
+```
