@@ -74,7 +74,7 @@ Here extracts selected page insights for over last 1000 days(query name page), a
       "type": "nested-query",
       "query": {
         "path": "feed",
-        "fields": "caption,message,created_time,type,description",
+        "fields": "caption,message,created_time,type,description,comments{message,created_time,from}",
         "ids": "177057932317550"
       }
     },
