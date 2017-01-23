@@ -103,10 +103,10 @@ to incrementally download only posts created past few days ago, use **since** pa
 ```
 {
     "name": "scrape",
-    "type": "nested-query",
-    "since" "14 days ago",
+    "type": "nested-query",    
     "query": {
       "path": "feed",
+      "since" "14 days ago",
       "fields": "caption,message,created_time,type,description",
       "ids": "177057932317550"
     }
