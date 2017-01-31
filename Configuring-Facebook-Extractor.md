@@ -60,6 +60,7 @@ Here extracts selected page insights for over last 1000 days(query name page), a
   "api-version": "v2.8",
   "queries": [
     {
+      "id": 1,
       "name": "page",
       "type": "nested-query",
       "query": {
@@ -70,6 +71,7 @@ Here extracts selected page insights for over last 1000 days(query name page), a
       }
     },
     {
+      "id": 2,
       "name": "scrape",
       "type": "nested-query",
       "query": {
@@ -79,6 +81,7 @@ Here extracts selected page insights for over last 1000 days(query name page), a
       }
     },
     {
+      "id": 3,
       "name": "posts",
       "type": "nested-query",
       "query": {
@@ -102,6 +105,7 @@ to download the whole feed including posts likes, comments and subcomments and i
 to incrementally download only posts created past few days ago, use **since** parameter as follows:
 ```
 {
+    "id": 2,
     "name": "scrape",
     "type": "nested-query",    
     "query": {
