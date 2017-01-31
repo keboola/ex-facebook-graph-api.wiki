@@ -41,6 +41,7 @@ Here extracts ads(query name ads), campaigns(query name campaigns), ads insights
   "api-version": "v2.8",
   "queries": [
     {
+      "id": 1,
       "name": "ads",
       "type": "nested-query",
       "query": {
@@ -50,6 +51,7 @@ Here extracts ads(query name ads), campaigns(query name campaigns), ads insights
       }
     },
     {
+      "id": 2,
       "name": "campaigns",
       "type": "nested-query",
       "query": {
@@ -59,6 +61,7 @@ Here extracts ads(query name ads), campaigns(query name campaigns), ads insights
       }
     },
     {
+      "id": 3,
       "name": "ads_insights",
       "type": "nested-query",
       "query": {
@@ -68,6 +71,7 @@ Here extracts ads(query name ads), campaigns(query name campaigns), ads insights
       }
     },
     {
+      "id": 4,
       "name": "adsets",
       "type": "nested-query",
       "query": {
